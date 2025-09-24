@@ -1,6 +1,6 @@
 [package]
 name = "devpath"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "UEFI Device Path parsing library"
 license = "MIT"
