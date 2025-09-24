@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        rust: [stable, beta, nightly, 1.80.0]  # stable, beta, nightly, and MSRV
+        rust: [stable, beta, nightly, 1.81.0]  # stable, beta, nightly, and MSRV
         mode: ["", "--release"]
     steps:
       - name: checkout code

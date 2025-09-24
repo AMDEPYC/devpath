@@ -8,4 +8,4 @@ repository = "https://github.com/AMDEPYC/devpath"
 readme = "README.md"
 keywords = ["uefi", "device-path", "firmware", "boot", "efi"]
 categories = ["embedded", "hardware-support", "parsing"]
-rust-version = "1.80"
+rust-version = "1.81"
